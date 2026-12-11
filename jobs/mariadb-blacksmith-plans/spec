@@ -49,3 +49,11 @@ properties:
 
         vm_type    What VM type to use for the standalone mariadb server.
                    Defaults to 'default'
+
+  stemcell_os:
+    description: "Stemcell OS for service instance deployments"
+    default: ubuntu-noble
+
+  stemcell_version:
+    description: "Stemcell version for service instance deployments"
+    default: latest

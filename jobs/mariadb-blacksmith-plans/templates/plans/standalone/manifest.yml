@@ -11,8 +11,8 @@ releases:
 
 stemcells:
 - alias: default
-  os: ubuntu-bionic
-  version: latest
+  os: <%= p('stemcell_os') %>
+  version: "<%= p('stemcell_version').to_s.gsub('"', '') %>"
 
 update:
   canaries: 1

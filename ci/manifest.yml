@@ -29,7 +29,7 @@ update:
 
 stemcells:
 - alias: default
-  os: ubuntu-xenial
+  os: ubuntu-noble
   version: latest
 
 releases:

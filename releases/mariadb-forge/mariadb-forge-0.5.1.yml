@@ -1,0 +1,27 @@
+name: mariadb-forge
+version: 0.5.1
+commit_hash: f31789e
+uncommitted_changes: false
+jobs:
+- name: mariadb-blacksmith-plans
+  version: e88b2c03baa9daa48fe0a4dd27a6999c2cac51d01512b5bcbd26cd4f2c458925
+  fingerprint: e88b2c03baa9daa48fe0a4dd27a6999c2cac51d01512b5bcbd26cd4f2c458925
+  sha1: sha256:7a5d53f7e2f8026a79b159ec9068b6db6dcc399adb978d63ea446a0ca006e2bb
+  packages: []
+- name: standalone
+  version: ae0b7c99748e0538ca7a7fdcc42b43783cbf95a16c832af42c482d805c4cb81c
+  fingerprint: ae0b7c99748e0538ca7a7fdcc42b43783cbf95a16c832af42c482d805c4cb81c
+  sha1: sha256:cfc6096f91fb8d08c96f1bf5486e4c9496a6ab87d1332aee96a745d7fbe3917c
+  packages:
+  - mariadb
+packages:
+- name: mariadb
+  version: 02dfb8da90611a17776db2155d1fc005d470ef5137dc376867bc481b70f99ecd
+  fingerprint: 02dfb8da90611a17776db2155d1fc005d470ef5137dc376867bc481b70f99ecd
+  sha1: sha256:ecb982b936962e02c7ede3dcd72d8fc6b4d2742652c32656d7ac78cc21cad9e2
+  dependencies: []
+license:
+  version: bbb5d860163ee53d5e97eadd99fecce8fcaabc50d2c1b81e9459aff6086e620a
+  fingerprint: bbb5d860163ee53d5e97eadd99fecce8fcaabc50d2c1b81e9459aff6086e620a
+  sha1: sha256:e51a393eb08aaf641502c6ab686da5ed666e84f13e7612763cdc137a3d170370
+no_compression: false
